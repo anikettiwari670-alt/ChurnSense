@@ -188,7 +188,7 @@ python -m src.train
 
 It reads the dataset from the `data/` directory, performs a stratified 80:20 train/test split, fits a preprocessing and Logistic Regression pipeline, prints a classification report and probability-based ROC-AUC, and saves a model artifact.
 
-**Artifact naming note:** The current `src/train.py` saves a new model as `models/churn_model_v2.pkl`, whereas the Streamlit application pages load `models/churn_model_v1.pkl`. Training the model does not automatically replace the model used by the app. Review and deliberately update the app's model path if you intend to deploy the newly trained v2 artifact.
+**Artifact naming:** `src/train.py` saves the fitted pipeline to `models/churn_model_v1.pkl`, matching the model path used by the Streamlit prediction and batch-prediction pages. Retrain the model before deployment if you want to refresh the artifact.
 
 ## Run Tests
 
