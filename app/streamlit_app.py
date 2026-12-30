@@ -1,7 +1,7 @@
 from pathlib import Path
 
 import streamlit as st
-from theme import apply_theme
+from app.theme import apply_theme
 
 # --------------------------------------------------
 # APP CONFIGURATION
