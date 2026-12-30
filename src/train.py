@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATA_PATH = ROOT / "data" / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
 MODEL_DIR = ROOT / "models"
-MODEL_PATH = MODEL_DIR / "churn_model_v2.pkl"
+MODEL_PATH = MODEL_DIR / "churn_model_v1.pkl"
 
 
 def train_model():
