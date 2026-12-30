@@ -1,8 +1,18 @@
+# Core application and model dependencies
 streamlit
 pandas
 numpy
 scikit-learn
 joblib
 plotly
+
+# Notebook, visualization and explainability dependencies
 matplotlib
+seaborn
 shap
+xgboost
+jupyter
+ipykernel
+
+# Testing
+pytest
