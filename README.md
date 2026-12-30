@@ -69,7 +69,7 @@ These results reflect the notebook's recorded experiment and should not be assum
 
 ## Streamlit Application
 
-The primary application entry point is **`app/streamlit_app.py`**. It uses Streamlit's navigation framework to provide four sections:
+The primary Streamlit Community Cloud and local entry point is **`app.py`**, which launches the full multipage application implemented in `app/streamlit_app.py`. It uses Streamlit's navigation framework to provide four sections:
 
 ### 1. Overview
 
@@ -171,12 +171,12 @@ pip install -r requirements.txt
 Run this command from the repository root:
 
 ```bash
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
 
 The local application URL is usually `http://localhost:8501`.
 
-> The root-level `app.py` is a separate introductory page. For the complete application with navigation, use `app/streamlit_app.py`.
+The root-level `app.py` launches the complete multipage experience, including Overview, Predict Churn, Batch Prediction, and Analytics.
 
 ## Train the Model
 
