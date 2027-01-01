@@ -1,18 +1,8 @@
-# Core application and model dependencies
-streamlit
-pandas
-numpy
-scikit-learn
-joblib
-plotly
-
-# Notebook, visualization and explainability dependencies
-matplotlib
-seaborn
-shap
-xgboost
-jupyter
-ipykernel
-
-# Testing
-pytest
+streamlit==1.41.1
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+joblib==1.4.2
+plotly==5.24.1
+xgboost==2.1.4
+shap==0.46.0
